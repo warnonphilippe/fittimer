@@ -3,15 +3,15 @@ title: Politique de confidentialité
 permalink: /confidentialite/
 ---
 
-# Politique de confidentialité de FitTimer
+# Politique de confidentialité de Haltivo
 
 Dernière mise à jour : 29 décembre 2026
 
-**FitTimer ne collecte aucune donnée.** L'app n'a ni compte, ni publicité, ni outil de mesure d'audience, et n'envoie rien à son auteur ni à des tiers.
+**Haltivo ne collecte aucune donnée.** L'app n'a ni compte, ni publicité, ni outil de mesure d'audience, et n'envoie rien à son auteur ni à des tiers.
 
 ## Ce que l'app enregistre
 
-FitTimer enregistre uniquement ce dont il a besoin pour fonctionner :
+Haltivo enregistre uniquement ce dont il a besoin pour fonctionner :
 
 - tes réglages : jours d'activité, séances, horaires, sons et pause des rappels ;
 - les séances faites ou passées, avec leur date ;
@@ -27,7 +27,7 @@ Les rappels sont programmés sur ton iPhone, sans passer par un serveur. Tu peux
 
 ## Santé
 
-FitTimer ne lit et n'écrit rien dans l'app Santé, et ne mesure pas ta fréquence cardiaque.
+Haltivo ne lit et n'écrit rien dans l'app Santé, et ne mesure pas ta fréquence cardiaque.
 
 ## Rapports d'Apple
 
@@ -47,4 +47,4 @@ Si l'app change sa façon de traiter les données, cette page sera mise à jour 
 
 ## Contact
 
-[Ouvre une demande sur GitHub](https://github.com/warnonphilippe/fittimer/issues) ou consulte la [page d'assistance]({{ "/" | relative_url }}).
+[Ouvre une demande sur GitHub](https://github.com/warnonphilippe/haltivo/issues) ou consulte la [page d'assistance]({{ "/" | relative_url }}).
